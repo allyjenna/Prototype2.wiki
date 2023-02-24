@@ -2,8 +2,19 @@
 By having only of storyline/theme does the player feel curious about the backstory? Do they feel like they're situated in the timeline/environment? Do they enjoy that they feel immersed in a story - would having different storylines in each room take away from the game? Would adding a time constraint to solve the escape room pressure the player in a way that motivates them to succeed? Real-life escape rooms have a time limit on them but if it's an online game should the player be able to have as much time as they need or should it simulate a real escape room? Would having puzzles and challenges varying in difficulty level allow the player some time to feel smart if they can solve something quickly? Would adding in a few easier and more intuitive puzzles motivate the player as they will be more confident in their intelligence and abilities which makes them more determined to beat the game? For more difficult puzzles, should they have the option to receive a hint or will that ruin the game? Would the player want an option for a hint if they are struggling to help them move forward or would it make the player feel bad for needing help? If there is no time limit, would hints be necessary if they can take as much time as they need? 
 
 # **Notes from playtest:**
-
+* take into account the keys that the user uses (arrows vs WASD). Because a clue uses WASD and people use those keys to move around it causes confusion"s" key should be down as it is more intuitive due to the location of the keys on the keyword 
+. * timer is stressful but in a challenging way and not frustrating 
+* hint option ( if there was a timer) would be helpful 
+* different themes in every room would be nice to see as it has not been done before 
+* time constraints could be bad pressure 
+* hint option is helpful but keep track of hints to show the player how many they have used
+* different themes would make the game interesting and fresh when you enter a new room 
+* take away the word mine cause players think it sounds like nine
+* multiple levels in one environment and go through one door to a new place or same place to show progress 
+* playing with things under objects, playing with colliding with objects to move them --> use the environment 
+* need the pressure of a time limit. makes you think differently with pressure and adrenalin 
+* no hints. would dumb down principal of game. if you can’t find clues then sucks to suck. 
 
 
 # **Reflection on result of playtest:** What did you learn? If you were to continue working on the prototype, what changes would you make?
-
+If I were to continue working on the prototype, I would have two playing options: The first one is more challenging as it is timed and hints will be counted. When the game is completed, you are ranked on a scoreboard based on your time. The hints would affect your score as using a hint will add time to your score. There could be two possibilities with this option. You have to complete the game in a certain amount of time (ex: 10 minutes), or there is no specific time to complete it but it is up to the player to be fast in order to be high on the scoreboard. There would also be a casual option for gameplay which would have no timer, no scoreboard and hints that can be used freely. The reason I would incorporate this is that I learnt during playtesting that the playtesters had different feelings about the use of hints and time constraints. Some players thought hints would be beneficial while some thought it would dumb down the game. Some players said they would appreciate having as much time as they need while others enjoy being under the constraint of a time limit. This will make the game suitable for everyone's needs as it allows the player to decide what type of game they are looking to play and how challenged they want to be. I also learnt that players would find the game more interesting if there were multiple themed rooms where each room had its own respective storyline. I will try to incorporate the environment more into the game as well. An example of this could be being able to move an object somewhere. Lastly, making the keys that are needed to use more clear could help gameplay.
